@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    <script defer src="index.js"></script>
+</head>
+
+<section id="nav">
+   <nav>
+        <div class="container nav__container nav__back-ground" style="background-image: url('https://t3.ftcdn.net/jpg/05/00/81/96/240_F_500819621_7bRfuKkKyaRYU6aJ1Sa9RBCPdscka6Iq.jpg')">
+            <div class="row nav__row">
+                <div class="nav__top">
+                    <ul class="nav__links">
+                        <li class="nav__link link__hover-effect">
+                            <a href="">Home</a>
+                        </li>
+                        <li class="nav__link link__hover-effect">
+                            <a href="">Find Your Movie</a>
+                        </li>
+                        <li>
+                        <button class="nav__link nav__link--btn">
+                            <a href="" class="nav__btn">Contact</a></button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+</section>
+<body>
+<main>
+    <section id="Landing">
+        <div class="container">
+            <div class="row">
+                <div class="movie__header">
+                    <h1>Browse our Movies</h1>
+                        <div class="nav__input">
+
+                            <input type="text" id="sortInput" placeholder="Search Movies...">
+                            <button class="nav__input--btn" onClick="searchMovies()">Search</button>
+                           
+
+                            <select id="nav__input--sort" onchange="filterMovies(event)">
+                                <option value="" disable selected>Sort</option>
+                                <option value="Alphabetical A to Z">Alphabetical A to Z</option>
+                                <option value="Alphabetical Z to A">Alphabetical Z to A</option>
+                                <option value="Newest to oldest">Newest to oldest</option>
+                                <option value="Oldest to newest">Oldest to newest</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="container">
+                    <div class="row">
+                        <div class="movies">
+                            <div class="movie">
+                                <div class="movie-card">
+                                    <div class="movie-card__container">
+                                        <figure class="movie__img--wrapper">
+                                            <img src="" alt="" class="movie__img">
+                                        </figure>
+                                        <div class="movie__card--spacer">
+                                            <img src="https://via.placeholder.com/250x150" alt"Card 1">
+                                        <h3>Title</h3>
+                                        <p><b>Release Date</b> fghjklkjhgfd</p>
+                                        <p><b>Description</b> dfghjkjhgfd</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </section>
+</main>
+
+   <footer>
+        <div class="container footer__container">
+            <div class="row footer__row">
+                <div class="footer__content" >
+                    <div class="footer__top">
+                    <ul class="footer__list">
+                        <li class="footer__link"><a href=""><p class="white link__hover-effect">Home</a></p></li>
+                        <li class="footer__link"><a href="#nav"><p class="white link__hover-effect">Find your movie</a></p></li>
+                        <li class="footer__link"><a href=""><p class="white link__hover-effect">Contact</a></p></li>
+                    </ul>
+                    </div>
+                    <div class="footer__bottom">
+                    <p class="white">Copyright &copy; 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>
