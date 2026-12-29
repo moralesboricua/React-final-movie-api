@@ -1,10 +1,17 @@
 
 import React from 'react'
+import Nav from './Nav'
+import { Outlet } from 'react-router-dom'
+import Footer from './Footer'
 
 const Layout = () => {
   return (
-    <div>Layout</div>
-  )
+  <>
+    <Nav />
+    <Outlet />
+    <Footer />
+  </>
+);
 }
 
 export default Layout
