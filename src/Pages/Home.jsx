@@ -31,6 +31,7 @@ const Home = () => {
 
     const movies = await fetch("http://www.omdbapi.com/?apikey=[31123595]&");
     const moviesData = await movies.json();
+  }
 
     useEffect(() => {
     main();
@@ -41,7 +42,6 @@ const Home = () => {
     <div> Home </div>
     
   )
-  }
 }
 
 export default Home
