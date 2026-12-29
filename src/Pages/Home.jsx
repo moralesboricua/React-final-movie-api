@@ -29,10 +29,17 @@ const Home = () => {
 
   async function main() {
 
-  return (
-
     const movies = await fetch("http://www.omdbapi.com/?apikey=[31123595]&");
     const moviesData = await movies.json();
+
+    useEffect(() => {
+    main();
+  }, []);
+
+
+  return (
+    <div> Home </div>
+    
   )
   }
 }
