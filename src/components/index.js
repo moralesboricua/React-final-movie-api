@@ -4,6 +4,6 @@
 
 
 
-async function main() {
+/* async function main() {
     await fetch("curl https://www.onepieceapi.com/api/characters?limit=1")
 }
